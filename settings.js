@@ -13,7 +13,7 @@ const __filename = fileURLToPath(import.meta.url);
 
 //~~~~~~~~~~~~< GLOBAL SETTINGS >~~~~~~~~~~~~\\
 
-global.owner = ["94756086474"] // ['628','628'] 2 owner atau lebih
+global.owner = ["94772128533"] // ['628','628'] 2 owner atau lebih
 global.author = 'Deneth'
 global.botname = 'Dead pool'
 global.packname = 'Deneth WhatsApp'
