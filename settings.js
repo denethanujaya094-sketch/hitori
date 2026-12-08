@@ -7,8 +7,8 @@ const __filename = fileURLToPath(import.meta.url);
 
 /*
 	* Create By Naze
-	* Follow https://github.com/nazedev
-	* Whatsapp : https://whatsapp.com/channel/0029VaWOkNm7DAWtkvkJBK43
+	* Follow deenth
+	* Whatsapp :94772128533
 */
 
 //~~~~~~~~~~~~< GLOBAL SETTINGS >~~~~~~~~~~~~\\
